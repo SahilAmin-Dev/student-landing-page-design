@@ -1,0 +1,70 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital@0;1&display=swap");
+:root {
+  --main-clr: #ffffff;
+  --primary-colorr: #96bb7c;
+  --secondry-color: #252b42;
+  --teritiary-color: #737373;
+}
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "montserrat";
+}
+body {
+  background: var(--main-clr);
+}
+
+/* header starts from here */
+header {
+  position: fixed;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-top: 2%;
+  width: 100vw;
+}
+
+#logo {
+  margin-right: 40px;
+  font-weight: 700;
+}
+.navbar > ul {
+  display: flex;
+  gap: 21px;
+  align-items: center;
+}
+.nav-links {
+  list-style: none;
+}
+.nav-links a {
+  text-decoration: none;
+  color: var(--teritiary-color);
+  font-size: 14px;
+}
+
+.actions {
+  display: flex;
+  gap: 30px;
+  margin-right: 10%;
+}
+#Login {
+  border: none;
+  color: var(--teritiary-color);
+  font-size: 14px;
+}
+#join-us {
+  background-color: var(--primary-colorr);
+  padding: 15px 25px;
+  color: var(--main-clr);
+  font-weight: 700;
+  border-radius: 5px;
+  border: none;
+}
+/* header ends here */
+
+#Home {
+  background-image: url(./images/background\ sec-.svg);
+  background-size: cover;
+  height: 100vh;
+}
