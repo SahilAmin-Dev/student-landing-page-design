@@ -55,6 +55,7 @@ header {
   font-size: 14px;
   font-weight: 700;
   padding: 0;
+  background: none;
 }
 #join-us {
   background-color: var(--primary-color);
@@ -200,6 +201,7 @@ header {
 }
 
 /*cources section ends here*/
+
 /* education section starts here */
 .Education-section {
   display: flex;
@@ -242,6 +244,8 @@ header {
 }
 /* education section ends here */
 
+/* packages section starts from here */
+
 .our-packages {
   display: flex;
   justify-content: center;
@@ -278,3 +282,123 @@ header {
   text-decoration: none;
   font-weight: 700;
 }
+/* packages section starts from here */
+
+/* product section starts from here */
+.product-section {
+  display: flex;
+  flex-direction: column;
+  gap: 112px;
+}
+.product-section-top {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-left: 14%;
+}
+.product-section-top h2 {
+  font-size: 40px;
+}
+.product-section-bottom {
+  display: flex;
+  gap: 3%;
+  justify-content: center;
+}
+.product-section-top h6 {
+  color: var(--primary-color);
+  font-size: 14px;
+  font-weight: 700;
+}
+.product-section-top > p {
+  letter-spacing: 0.2px;
+  line-height: 20px;
+  color: var(--teritiary-color);
+}
+.product-section-top > p > span {
+  display: block;
+}
+.cards {
+  width: 238px;
+  height: 300px;
+  position: relative;
+}
+.cards > .icons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  padding-bottom: 8%;
+}
+
+.sale {
+  position: absolute;
+  top: 8%;
+  left: 8%;
+  background: #e74040;
+  width: 51px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 3px;
+}
+.sale > h6 {
+  color: var(--main-clr);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  padding: 10px 10px;
+}
+.icons > i {
+  display: flex;
+  justify-content: center;
+  border-radius: 44.79%;
+  background: var(--main-clr);
+  font-size: 26px;
+  padding: 10px 20px;
+}
+.icons {
+  position: absolute;
+  bottom: 2%;
+  left: 15%;
+}
+.content {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  gap: 20px;
+}
+.content > div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.content > div > h6 {
+  color: var(--primary-color);
+  font-weight: 700;
+  font-size: 14px;
+}
+.content > h5 {
+  font-family: 700;
+  font-size: 16px;
+}
+.content > p {
+  color: var(--teritiary-color);
+}
+.content > p > span {
+  display: block;
+}
+.content > p > #price {
+  display: inline;
+  color: #ffab71;
+}
+.content > button {
+  height: 44px;
+  width: 145px;
+  color: var(--primary-color);
+  font-weight: 700;
+  border-radius: 37px;
+  padding: 10px 20px;
+  letter-spacing: 0.2px;
+  border: 1px solid var(--primary-color);
+}
+/* product section starts from here */
