@@ -662,3 +662,70 @@ header {
   border-radius: 5px;
 }
 /* contact section ends here */
+
+/* footer section starts from here */
+footer {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.information {
+  display: flex;
+  justify-content: space-evenly;
+  padding: 50px 0;
+}
+.information > div {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.information > div h5 {
+  font-weight: 700;
+  font-size: 16px;
+}
+.information > div > a {
+  text-decoration: none;
+  color: var(--teritiary-color);
+  font-weight: 700;
+  line-height: 20px;
+  letter-spacing: 0.2px;
+  font-size: 14px;
+}
+
+.get-in-touch > div > h5 {
+  font-weight: 700;
+  font-size: 16px;
+}
+.get-in-touch > div > a {
+  text-decoration: none;
+  color: var(--teritiary-color);
+  font-weight: 700;
+  line-height: 20px;
+  letter-spacing: 0.2px;
+  font-size: 14px;
+}
+.get-in-touch > div > i {
+  color: var(--primary-color);
+}
+.get-in-touch > div > a > span {
+  display: block;
+}
+.footer-end {
+  display: flex;
+  justify-content: space-around;
+
+  padding: 25px 0;
+}
+.footer-end > p {
+  color: var(--teritiary-color);
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: 0.2px;
+}
+.social-media-icons {
+  display: flex;
+  font-size: 26px;
+  gap: 20px;
+  color: var(--primary-color);
+}
+/* footer section ends here */
